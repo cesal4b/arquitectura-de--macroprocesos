@@ -465,11 +465,11 @@
 
     <div class="metrics">
       <div class="metric cs-tip" data-tip="Es el nivel más alto de la arquitectura de procesos del CESA: una agrupación estratégica de procesos relacionados que comparten un propósito institucional común y contribuyen al cumplimiento de la estrategia, la misión y los objetivos organizacionales."><div class="n">7</div><div class="l">Macroprocesos</div></div>
-      <div class="metric cs-tip" data-tip="Un conjunto estructurado de actividades interrelacionadas que transforma entradas en resultados mediante recursos, capacidades y controles coordinados, con el propósito de generar valor para los clientes y demás partes interesadas."><div class="n">27</div><div class="l">Procesos <span class="wip-tag">En construcción</span></div><div class="metric-sub">10 de 27 entregados</div></div>
-      <div class="metric cs-tip" data-tip="La descripción secuencial y lógica de las actividades necesarias para ejecutar un proceso, definiendo responsables, decisiones y controles. En el CESA se documentan en diagramas BPMN mediante Bizagi Modeler."><div class="n">146</div><div class="l">Procedimientos <span class="wip-tag">En construcción</span></div><div class="metric-sub">171 proyectos de 290 proyectados</div></div>
+      <div class="metric cs-tip" data-tip="Un conjunto estructurado de actividades interrelacionadas que transforma entradas en resultados mediante recursos, capacidades y controles coordinados, con el propósito de generar valor para los clientes y demás partes interesadas."><div class="n">27</div><div class="l">Procesos <span class="wip-tag">En construcción</span></div><div class="metric-sub">15 de 27 entregados</div></div>
+      <div class="metric cs-tip" data-tip="La descripción secuencial y lógica de las actividades necesarias para ejecutar un proceso, definiendo responsables, decisiones y controles. En el CESA se documentan en diagramas BPMN mediante Bizagi Modeler."><div class="n">153</div><div class="l">Procedimientos <span class="wip-tag">En construcción</span></div><div class="metric-sub">171 proyectos de 290 proyectados</div></div>
     </div>
 
-    <p class="insight">La estructura evidencia una arquitectura integral, con trazabilidad desde el nivel estratégico hasta los procedimientos operativos.<strong class="insight-highlight">Concentración relevante: a la fecha 58% de los procedimientos se ubican en soporte institucional.</strong></p>
+    <p class="insight">La estructura evidencia una arquitectura integral, con trazabilidad desde el nivel estratégico hasta los procedimientos operativos.<strong class="insight-highlight">Concentración relevante: a la fecha 55% de los procedimientos se ubican en soporte institucional.</strong></p>
   </div>
 </header>
 
@@ -845,7 +845,11 @@ const MACRO = [
    {
     "name": "Planeación de la oferta de valor",
     "desc": "Identificación, análisis de viabilidad y priorización de oportunidades estratégicas, nacionales e internacionales, para el desarrollo de la oferta de valor del CESA, garantizando coherencia con las directrices institucionales y su potencial de impacto.",
-    "leaders": [],
+    "leaders": [
+     "Decana de pregrado y posgrados",
+     "Decana CESA Empresarial",
+     "Directora LLL"
+    ],
     "procs": [
      "Planeación de oferta de valor formal",
      "Planeación de oferta de valor LLL",
@@ -868,8 +872,15 @@ const MACRO = [
    {
     "name": "Innovación en pedagogía y experiencias de aprendizaje",
     "desc": "Desarrollo, pilotaje y escalamiento de modelos educativos innovadores mediante laboratorios pedagógicos, experimentación institucional y difusión de buenas prácticas docentes alineadas con el enfoque propio del CESA.",
-    "leaders": [],
-    "procs": []
+    "leaders": [
+     "Directora de Innovación Pedagógica"
+    ],
+    "procs": [
+     "Desarrollo y fortalecimiento de competencias del perfil docente – CESA",
+     "Gestión de comunidades de aprendizaje e iniciativas de innovación",
+     "Gestión de la transformación e innovación de prácticas pedagógicas",
+     "Seguimiento y evaluación de los resultados de la práctica docente"
+    ]
    }
   ]
  },
@@ -892,7 +903,10 @@ const MACRO = [
      "Atracción de Estudiantes",
      "Inteligencia de mercados",
      "Ejecución Eventos",
-     "Debida Diligencia"
+     "Debida Diligencia",
+     "Adquisición de productos filantrópicos - montos altos",
+     "Adquisición de productos filantrópicos - montos menores",
+     "Asignación de recursos para la ejecución de proyectos filantrópicos"
     ]
    },
    {
@@ -975,9 +989,10 @@ const MACRO = [
     "leaders": [],
     "procs": [
      "Análisis de los recursos de información",
-     "Selección y adquisición de recursos de información",
-     "Circulación y préstamos de recursos",
-     "Formación de usuarios - recursos de información"
+     "Selección y adquisición de recursos",
+     "Acceso y consulta",
+     "Formación de usuarios",
+     "Disponibilidad y asignación de espacios"
     ]
    },
    {
@@ -1038,6 +1053,7 @@ const MACRO = [
      "Vinculación laboral o contractual",
      "Busqueda y seleccion de Aprendices",
      "Sanciones disciplinarias - Colaboradores",
+     "Desvinculación laboral y liquidación",
      "Sendero del progreso",
      "Recepción novedades, emisión y pago de nómina",
      "Seguridad social y prestaciones sociales",
@@ -1055,18 +1071,18 @@ const MACRO = [
      "Cumplimiento de entes de control personas y cultura",
      "Desarrollo del talento",
      "Gestión de evaluación del desempeño",
-     "Plan anual SG-SST",
-     "Cumplimiento de requisitos legales SG-SST",
+     "Plan Anual y presupuesto de SG-SST",
+     "Gestión del cambio SG-SST",
+     "Identificación, evaluación y cumplimiento de requisitos legales SG-SST",
+     "Exámenes médicos",
      "Reporte e investigación de accidentes e incidentes laborales",
      "Validación, elaboración y ejecución del plan epidemiológico",
      "Auditoría externa e interna SG-SST",
-     "Exámenes médicos",
      "Flujo padre SG-SST",
-     "Gestión del cambio SG-SST",
-     "Elaboración y revisión de informe de gestión SG-SST",
+     "Elaboración y revisión de informe de gestión anual SG-SST",
      "Verificación del cumplimiento de requisitos SST contratistas",
-     "Gestión del cambio personas y cultura",
-     "Cultura"
+     "Ciclo de personas y cultura",
+     "Gestión del cambio personas y cultura"
     ]
    },
    {
@@ -1114,11 +1130,9 @@ const MACRO = [
     "name": "Administración de activos fijos",
     "desc": "Gestión del ciclo de vida de los activos fijos institucionales mediante su inventario físico, asignación y baja, asegurando control, trazabilidad y uso eficiente de los recursos patrimoniales, de manera que estos respalden eficientemente la operación institucional.",
     "leaders": [
-     "Director General Financiero"
+     "Líder Contable"
     ],
     "procs": [
-     "Desempeño y monitoreo de la infraestructura",
-     "Manejo de activos fijos",
      "Activos fijos"
     ]
    },
@@ -1189,10 +1203,16 @@ const MACRO = [
 // por el equipo CESA). Todo lo que no esté en este set se muestra con el tag "En construcción" — a nivel de
 // procedimiento individual, y a nivel de proceso solo cuando NO el 100% de sus procedimientos están aquí.
 const GREEN_PROCS = new Set([
- "Gestión de PQRSF",
+ "Gestión de PQRSF","Modelo de gobernanza de TI","Formulación del Peti","Activos fijos",
  "Inteligencia institucional y analítica","Seguimiento de visualizadores","Medición de impacto",
  "Formación y desarrollo Interno","Investigación estratégica y análisis del entorno",
  "Diagnóstico de Experiencia Digital y Comportamiento del Usuario",
+ "Planeación de oferta de valor formal","Planeación de oferta de valor LLL",
+ "Planeación de oferta de valor CESA Empresarial","Planeación Bienestar",
+ "Desarrollo y fortalecimiento de competencias del perfil docente – CESA",
+ "Gestión de comunidades de aprendizaje e iniciativas de innovación",
+ "Gestión de la transformación e innovación de prácticas pedagógicas",
+ "Seguimiento y evaluación de los resultados de la práctica docente",
  "Análisis y diseño del plan estratégico de comunicación y gestión de marca",
  "Implementación de la estrategia y generación de la narrativa CESA",
  "Comunicaciones internas y externas","Gestión de Prensa","Premios y Reconocimientos",
@@ -1202,13 +1222,23 @@ const GREEN_PROCS = new Set([
  "Suspensión y cierre de programa","Acreditación internacional primera vez y reacreditación",
  "Acreditación nacional primera vez o reacreditación","Visitas de pares",
  "Gestión de contenidos institucionales y educativos",
+ "Análisis de los recursos de información","Selección y adquisición de recursos","Acceso y consulta",
+ "Formación de usuarios","Disponibilidad y asignación de espacios",
  "Búsqueda, postulación, selección de candidatos","Vinculación laboral o contractual","Busqueda y seleccion de Aprendices",
- "Sanciones disciplinarias - Colaboradores","Sendero del progreso","Recepción novedades, emisión y pago de nómina",
+ "Sanciones disciplinarias - Colaboradores","Desvinculación laboral y liquidación",
+ "Sendero del progreso","Recepción novedades, emisión y pago de nómina",
  "Seguridad social y prestaciones sociales","Sendero de crecimiento","Sendero de reconocimiento",
  "Sendero de vitalidad","Depuración de cartera administradoras EPS, AFP, ARL, CCF","Cobro de incapacidades",
  "Plan de bienestar y beneficios","Planeación y control de presupuesto de planta de personal","Estructura y gestión salarial",
  "Administración de beneficios","Servicio al colaborador o profesores","Planeación, ejecución y control presupuesto del área",
  "Cumplimiento de entes de control personas y cultura",
+ "Desarrollo del talento","Gestión de evaluación del desempeño","Plan Anual y presupuesto de SG-SST",
+ "Gestión del cambio SG-SST","Identificación, evaluación y cumplimiento de requisitos legales SG-SST",
+ "Exámenes médicos","Reporte e investigación de accidentes e incidentes laborales",
+ "Validación, elaboración y ejecución del plan epidemiológico","Auditoría externa e interna SG-SST",
+ "Flujo padre SG-SST","Elaboración y revisión de informe de gestión anual SG-SST",
+ "Verificación del cumplimiento de requisitos SST contratistas",
+ "Ciclo de personas y cultura","Gestión del cambio personas y cultura",
  "Gestión de compras","Gestión de proveedores","Gestión de garantías","Gestión de almacén","Planeación de compras",
  "Planeación, elaboración y seguimiento al plan maestro infraestructura",
  "Programación y desarrollo obras y adecuaciones","Mantenimiento locativo correctivo y de obras menores",
